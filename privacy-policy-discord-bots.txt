@@ -1,6 +1,6 @@
 Privacy Policy for [Bot Name]
 
-This Privacy Policy governs the collection, use, and sharing of personal information by [Bot Name], a Discord bot developed by [Developer Name]. By using [Bot Name], you agree to the terms of this Privacy Policy.
+This Privacy Policy governs the collection, use, and sharing of personal information by SNM_Eventos, a Discord bot developed by Mj Alvega. By using SNM_Eventos, you agree to the terms of this Privacy Policy.
 
 Information We Collect
 
@@ -28,8 +28,8 @@ We may update this Privacy Policy from time to time, and we will post the update
 
 Contact Us
 
-If you have any questions or concerns about this Privacy Policy, please contact us at [Developer Email].
+If you have any questions or concerns about this Privacy Policy, please contact us at gmail.com.
 
 Effective Date
 
-This Privacy Policy is effective as of [Effective Date].
+This Privacy Policy is effective as of 2026-12-18.
